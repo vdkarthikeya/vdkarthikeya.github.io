@@ -16,7 +16,7 @@
   var ZMAX = 12, STREAM = 0.85, SPIN = 0.028, DONE = 0.05, MAXFIT = 1600;
   var HIST = 96;
 
-  var stage, spot, field, fctx, dots, dctx, off, octx, img, sparkPath, sparkDot, lossEl, btnA, btnB;
+  var stage, spot, field, fctx, dots, dctx, off, octx, img, sparkPath, sparkDot, lossEl, epochEl, accEl, btnA, btnB;
   var net, pts = [], seed = 0, epoch = 0, last = { loss: NaN, acc: 0 };
   var hist = [], histStride = 1, histAcc = 0, histN = 0;
   var W = 0, H = 0, dpr = 1, GX = 0, GY = 0, cell = 8, zs, fall, cx = 0, cy = 0, unit = 1;
@@ -276,8 +276,10 @@
     return g <= 0 ? 0 : g >= 1 ? 1 : 1 - (1 - g) * (1 - g);
   }
 
-  /* The sparkline and loss readout are optional markup; the hero now ships without them, so skip unless all three exist */
+  /* The stats line under the field: epoch, a log-scale loss sparkline with the current loss, and training accuracy */
   function drawSpark() {
+    if (epochEl) epochEl.textContent = epoch.toLocaleString("en-US");
+    if (accEl) accEl.textContent = epoch ? Math.round(last.acc * 100) + "%" : "0%";
     if (!sparkPath || !sparkDot || !lossEl) return;
     if (!hist.length) { sparkPath.setAttribute("d", ""); sparkDot.setAttribute("r", 0); lossEl.textContent = "0.000"; return; }
     var w = 96, h = 18, lo = Math.log(0.01), hi = Math.log(1), dpath = "";
@@ -325,9 +327,13 @@
   function loop() { if (!raf && visible && !reduce.matches && net) raf = requestAnimationFrame(tick); }
   function settle() {
     placePoints();
-    var guard = 0;
-    /* train to a crisp fit offscreen (a few hundred ms at most), then paint one still frame */
-    while (guard++ < MAXFIT && !(last.loss < 0.015 && last.acc === 1)) train(1);
+    /* train to a crisp fit offscreen (a few hundred ms at most), then paint one still frame;
+       a rare bad initialization stalls, so restart the weights and try again (up to three tries) */
+    function fit() { return last.loss < 0.015 && last.acc === 1; }
+    for (var tries = 0; tries < 3 && !fit(); tries++) {
+      if (tries) reinit();
+      for (var guard = 0; guard < MAXFIT && !fit(); guard++) train(1);
+    }
     now = t0 = performance.now();
     evalGrid(); paint(true);
   }
@@ -364,7 +370,7 @@
     if (!stage || !field || !dots || !TN || !field.getContext) return;
     fctx = field.getContext("2d"); dctx = dots.getContext("2d");
     off = document.createElement("canvas"); octx = off.getContext("2d");
-    sparkPath = el("sparkPath"); sparkDot = el("sparkDot"); lossEl = el("lossVal");
+    sparkPath = el("sparkPath"); sparkDot = el("sparkDot"); lossEl = el("lossVal"); epochEl = el("epochVal"); accEl = el("accVal");
     btnA = el("clsA"); btnB = el("clsB");
     if (btnA && btnB) {
       btnA.addEventListener("click", function () { setClass(0); });

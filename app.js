@@ -52,8 +52,13 @@
         ext(c.linkedin, "btn btn-ico", ICO_LI, "LinkedIn") +
       '</div>' +
       '<div class="now"><p class="now-h">Currently</p><ul class="now-list">' + D.current.map(function (x) { return '<li>' + x + '</li>'; }).join("") + '</ul></div>';
-    /* Only the controls sit under the field: the class of the next point you add, and a reshuffle */
+    /* Under the field: one line of live training numbers, then the class of the next point you add and a reshuffle */
     el("lab").innerHTML =
+      '<div class="lab-stats">' +
+        '<span class="st">Epoch <b id="epochVal">0</b></span>' +
+        '<span class="st">Loss <svg class="spark" viewBox="0 0 96 18" aria-hidden="true"><path id="sparkPath"/><circle id="sparkDot" r="0"/></svg><b id="lossVal">0.000</b></span>' +
+        '<span class="st">Accuracy <b id="accVal">0%</b></span>' +
+      '</div>' +
       '<div class="lab-ctl">' +
         '<span class="chips" role="group" aria-label="Class of the next point you add to the field">' +
           '<button class="chip" id="clsA" type="button" aria-pressed="true"><i class="sw sw-a"></i>Class A</button>' +
@@ -309,7 +314,14 @@
     window.addEventListener("resize", onScroll);
     window.addEventListener("hashchange", function () { go(location.hash.slice(1) || "top", false); });
 
-    var start = location.hash.slice(1);
+    /* A reload always starts at the top and replays the intro; only a fresh visit follows a #section link */
+    var nav = performance.getEntriesByType ? performance.getEntriesByType("navigation")[0] : null;
+    var reloaded = nav ? nav.type === "reload" : (performance.navigation && performance.navigation.type === 1);
+    if (reloaded) {
+      try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+      window.scrollTo(0, 0);
+    }
+    var start = reloaded ? "" : location.hash.slice(1);
     if (start && (IDS.indexOf(start) > -1 || start === "about" || start === "leadership" || start === "contact")) {
       requestAnimationFrame(function () { go(start, false); spy(); });
     }

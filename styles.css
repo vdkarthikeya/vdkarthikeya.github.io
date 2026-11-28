@@ -156,6 +156,13 @@ a:hover .arr { transform: translate(2px, -2px); }
 .shuffle { width: 30px; height: 30px; display: inline-grid; place-items: center; padding: 0; border-radius: 8px; border: 1px solid var(--line-2); background: transparent; color: var(--soft); cursor: pointer; transition: color .2s, border-color .2s, transform .5s cubic-bezier(.2, .8, .2, 1); }
 .shuffle:hover { color: var(--ink); border-color: var(--ink); transform: rotate(180deg); }
 .shuffle .ico { width: 16px; height: 16px; }
+.lab-stats { display: flex; justify-content: flex-end; align-items: center; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 10px; font-family: var(--f-mono); font-size: 12px; color: var(--soft); }
+.lab-stats .st { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
+.lab-stats b { font-weight: 400; color: var(--ink); font-variant-numeric: tabular-nums; }
+#epochVal { min-width: 4.6ch; } #lossVal { min-width: 4.4ch; } #accVal { min-width: 3.6ch; }
+.spark { width: 72px; height: 14px; overflow: visible; margin-right: 3px; }
+.spark path { fill: none; stroke: var(--hot); stroke-width: 1.25; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.spark circle { fill: var(--hot); }
 .lab-ctl { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
 .chips { display: inline-flex; gap: 4px; }
 .chip { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 550; padding: 4px 9px; border-radius: 7px; border: 1px solid transparent; background: transparent; color: var(--soft); cursor: pointer; white-space: nowrap; transition: border-color .2s, color .2s; }
@@ -196,7 +203,7 @@ a.hl:hover { color: var(--accent-ink); }
   font-family: var(--f-title); font-size: clamp(18px, 1.4vw, 20px); font-weight: 650;
   letter-spacing: 0; line-height: 1.25; margin: 0;
 }
-.edu-degree { font-family: var(--f-body); color: var(--soft); font-size: 16.5px; line-height: 1.35; margin-top: 4px; }
+.edu-degree { font-family: var(--f-body); color: var(--accent-ink); font-size: 16.5px; line-height: 1.35; margin-top: 4px; }
 .edu-gpa { font-size: 14.5px; color: var(--soft); margin-top: 8px; }
 .edu-gpa b { font-weight: 400; color: var(--accent-ink); }
 /* Dates: one fixed-width, left-aligned column shared by Education and Experience, so every start month lines up */
@@ -362,6 +369,9 @@ a.hl:hover { color: var(--accent-ink); }
   .btn { padding: 8px 12px; font-size: 14px; }
   .hero-acts .arr { display: none; }
   .chip { padding: 5px 8px; }
+  .lab-stats { gap: 6px 12px; }
+  .lab-stats .st { gap: 5px; }
+  .spark { width: 46px; }
 }
 
 /* Geist Pixel ships one weight: synthesis is off, so emphasis comes from size; paragraphs (Geist Sans) keep real weights */

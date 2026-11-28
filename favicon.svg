@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <rect x="2" y="2" width="96" height="96" rx="22" fill="#FBFBF9" stroke="#d8d6cd" stroke-width="2"/>
-  <text x="50" y="46" text-anchor="middle" dominant-baseline="central"
-        font-family="Georgia,'Times New Roman','Spectral',serif" font-size="44" font-weight="700"
-        letter-spacing="-2" fill="#18181A">DV</text>
-  <rect x="33" y="68" width="34" height="6" rx="2" fill="#0F3C38"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 15" shape-rendering="crispEdges">
+  <rect width="15" height="15" rx="3.3" fill="#0A120E" shape-rendering="geometricPrecision"/>
+  <g fill="#E8EEEC"><rect x="2" y="3" width="4" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="6" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="2" y="9" width="4" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="8" y="6" width="3" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="11" y="8" width="2" height="1"/><rect x="8" y="9" width="1" height="1"/><rect x="12" y="9" width="1" height="1"/></g>
+  <rect x="5" y="11" width="5" height="1" fill="#6FD3C2"/>
 </svg>
