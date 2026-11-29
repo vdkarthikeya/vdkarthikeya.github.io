@@ -300,8 +300,7 @@ const siteData = {
         "poster": "assets/projects/next-step/poster.webp",
         "fallback": "assets/projects/next-step/desk-letter.webp",
         "alt": "Next Step on a desktop browser, from the home page to a finished letter to an insurer"
-      },
-      "note": "Student prototype. General information, not legal or insurance advice."
+      }
     },
     {
       "title": "Hindsight",
@@ -324,8 +323,7 @@ const siteData = {
       "media": {
         "type": "schematic",
         "alt": "Schematic of the SightLine pipeline: 5-second windows, CLIP embeddings, three blended scores and a 60-second recap strip"
-      },
-      "note": "Team project. My pull requests are open and not merged yet."
+      }
     },
     {
       "title": "Movie Genre Classification",
