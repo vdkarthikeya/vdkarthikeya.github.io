@@ -146,10 +146,10 @@ const siteData = {
           "role": "Fung Fellow, Health + Innovation Track",
           "dates": "Aug 2026 - Present",
           "bullets": [
-            "Work on a three-person team with mentorship from The After Collective, a nonprofit building a free AI recovery coach for disaster survivors, as part of the Fung Fellowship's Health + Innovation track.",
+            "Work on a three-student team in the Fung Fellowship's Health + Innovation track, partnered with The After Collective, a nonprofit helping wildfire survivors. They guide us and we do the work.",
             "Led and ran interviews and prototype sessions with wildfire survivors, recovery group leaders and insurance professionals, and helped narrow the team's focus to the person who runs a household's insurance claim.",
-            "Built <a class='ul' href='#projects' data-go='projects'>Next Step</a>, a hosted website that helps survivors write a letter to their insurer with one clear ask, and rebuilt its start screen around the letter after users did not find the reply helper on their own.",
-            "Serve as DRI of the week and keep the team's documentation current, including the main project doc, running notes, weekly status updates and shipped log."
+            "Built <a class='ul' href='#projects' data-go='projects'>Next Step</a>, a prototype that helps survivors with insurance: the website, backend, hosting and GitHub repo, with feedback from our sessions built in.",
+            "Serve as a DRI, keep the project moving, and keep the documentation current for our instructors, TAs and The After Collective."
           ],
           "logo": "assets/logos/fung.png"
         },
@@ -290,7 +290,7 @@ const siteData = {
   "projects": [
     {
       "title": "Next Step",
-      "line": "Next Step is a free website that helps California wildfire survivors deal with the aftermath of a disaster. It is built with plain JavaScript on Cloudflare Pages, with a hosted Llama model on Cloudflare Workers AI grounded in 15 numbered source notes, and its chat replies stream as they are written.",
+      "line": "Next Step is a free website that helps California wildfire survivors deal with the aftermath of a disaster. It is built with plain JavaScript on Cloudflare Pages, with a hosted Llama model on Cloudflare Workers AI that answers from cited source notes. I built it with two other Fung Fellowship students, and I handle the technical side.",
       "when": "",
       "site": "https://next-step-2fg.pages.dev",
       "repo": "https://github.com/nextstep-wildfire/next-step",
@@ -317,7 +317,7 @@ const siteData = {
     },
     {
       "title": "SightLine",
-      "line": "SightLine turns a day of smart-glasses footage into a 60-second recap. On the ML team, I'm building the CLIP embeddings that group similar clips and the scoring pipeline that ranks the best moments.",
+      "line": "SightLine turns a day of smart-glasses footage into a 60-second recap. It is a project in the Open Projects club, and I'm on its ML team. I built the CLIP clip embeddings and a scoring pipeline that ranks the best moments, both merged.",
       "when": "",
       "repo": "https://github.com/vdkarthikeya/sightline-ml-public",
       "media": {
@@ -327,7 +327,7 @@ const siteData = {
     },
     {
       "title": "Movie Genre Classification",
-      "line": "This model predicts a movie's genres from its plot across 42K+ films. It compares MiniLM, MPNet and e5-large-v2 embeddings with Logistic Regression, XGBoost and LightGBM, and Logistic Regression won.",
+      "line": "A five-student group project for a Data Science Society DeCal that predicts a movie's genres from its text across 42K+ films. We compared MiniLM, MPNet and e5-large-v2 embeddings with Logistic Regression, XGBoost and LightGBM, and Logistic Regression won.",
       "when": "",
       "repo": "https://github.com/vdkarthikeya/movie-genre-classification-nlp",
       "media": {
