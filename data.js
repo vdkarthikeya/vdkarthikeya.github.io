@@ -335,7 +335,7 @@ const siteData = {
     },
     {
       "title": "SightLine",
-      "line": "SightLine turns a day of smart-glasses footage into a 60-second recap. It is a project in the Open Projects club, and I'm on its ML team. I built the CLIP clip embeddings and a scoring pipeline that ranks the best moments, both merged. I also received the team's glue award, for showing up to every meeting and keeping the team connected.",
+      "line": "SightLine turns a day of smart-glasses footage into a 60-second recap. It is a project in the Open Projects club, and I'm on its ML team. I built the CLIP clip embeddings and a scoring pipeline that ranks the best moments, both merged. I also received the team's glue award at the end-of-semester banquet, for showing up to every meeting and keeping the team connected.",
       "when": "",
       "repo": "https://github.com/vdkarthikeya/sightline-ml-public",
       "media": {
