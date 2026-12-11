@@ -138,7 +138,7 @@ const siteData = {
         "rows": [
           {
             "code": "CDSS 94",
-            "title": "Full-Stack Post-Training & RSI",
+            "title": "Full-Stack Post-Training & RSI: Advanced Topics and Applications",
             "grade": "IP",
             "muted": true
           },
