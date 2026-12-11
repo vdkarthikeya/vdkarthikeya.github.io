@@ -232,7 +232,7 @@ const siteData = {
         {
           "company": "DATA C8: Foundations of Data Science",
           "role": "Course Staff (UCS1)",
-          "dates": "Jan 2027 - May 2027",
+          "dates": "Incoming Spring 2027",
           "bullets": [
             "UCS1 for Spring 2027, under Professors John DeNero and Ramesh Sridharan."
           ],
