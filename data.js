@@ -261,7 +261,8 @@ const siteData = {
           "dates": "Jan 2027 - May 2027",
           "bullets": [
             "Accepted a director position on Open Projects' Spring 2027 board, in the Education Department."
-          ]
+          ],
+          "logo": "assets/logos/openprojects.png"
         },
         {
           "company": "CDSS Dean's Cabinet",
