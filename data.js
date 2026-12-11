@@ -10,9 +10,8 @@ const siteData = {
     "linkedin": "https://www.linkedin.com/in/vdkarthikeya"
   },
   "current": [
-    "Course Staff (Tutor/Reader), CDSS 198",
-    "Transfer Representative, CDSS Dean's Cabinet",
-    "Fung Fellow, Health + Innovation Track"
+    "Course Staff (Reader), CDSS 198: Career Seminar",
+    "Transfer Representative, CDSS Dean's Cabinet"
   ],
   "hero": {
     "line": "Senior at UC Berkeley studying Data Science, with a concentration in Applied Mathematics. I'm into AI/ML and building with data."
@@ -20,7 +19,7 @@ const siteData = {
   "greeting": "Hi, I'm Karthik.",
   "intro": [
     "I'm a senior at <a class='hl' href='https://www.berkeley.edu' target='_blank' rel='noopener'>UC Berkeley</a> studying <a class='hl' href='https://cdss.berkeley.edu/dsus' target='_blank' rel='noopener'>Data Science</a>, concentrating in Applied Mathematics, and a <span class='hl'>proud transfer student</span>. I started at De Anza College before Berkeley, mostly figuring out the path on my own.",
-    "That's a big part of why I teach. I'm on undergraduate course staff for CDSS 198: Transfer Seminar and CDSS 198: Career Seminar, and I'm a Fung Fellow building <a class='hl' href='#projects' data-go='projects'>Next Step</a>, a free tool that helps wildfire survivors write to their insurer. I'm into AI/ML and still exploring where I fit."
+    "That's a big part of why I teach. I'm on undergraduate course staff for CDSS 198: Career Seminar, tutored for CDSS 198: Transfer Seminar this fall, and I'm a Fung Fellow who built <a class='hl' href='#projects' data-go='projects'>Next Step</a>, a free tool that helps wildfire survivors deal with their insurer. I'm into AI/ML and still exploring where I fit."
   ],
   "about": {
     "bio": [
@@ -144,12 +143,13 @@ const siteData = {
           "company": "Fung Fellowship at UC Berkeley",
           "url": "https://funginstitute.berkeley.edu/",
           "role": "Fung Fellow, Health + Innovation Track",
-          "dates": "Aug 2026 - Present",
+          "dates": "Aug 2026 - Dec 2026",
           "bullets": [
-            "Work on a three-student team in the Fung Fellowship's Health + Innovation track, partnered with The After Collective, a nonprofit helping wildfire survivors. They guide us and we do the work.",
+            "Worked on a three-student team in the Fung Fellowship's Health + Innovation track, partnered with The After Collective, a nonprofit helping wildfire survivors. They guided us and we did the work.",
             "Led and ran interviews and prototype sessions with wildfire survivors, recovery group leaders and insurance professionals, and helped narrow the team's focus to the person who runs a household's insurance claim.",
             "Built <a class='ul' href='#projects' data-go='projects'>Next Step</a>, a prototype that helps survivors with insurance: the website, backend, hosting and GitHub repo, with feedback from our sessions built in.",
-            "Serve as a DRI, keep the project moving, and keep the documentation current for our instructors, TAs and The After Collective."
+            "Served as a DRI, kept the project moving, and kept the documentation current for our instructors, TAs and The After Collective.",
+            "Designed the Next Step website and our final presentation slides. We pitched in an 8-minute presentation with a live demo, and the judges gave our team one of three honorable mentions, praising the slide and website design."
           ],
           "logo": "assets/logos/fung.png"
         },
@@ -195,6 +195,15 @@ const siteData = {
       "group": "Teaching",
       "items": [
         {
+          "company": "DATA C8: Foundations of Data Science",
+          "role": "Course Staff (UCS1)",
+          "dates": "Jan 2027 - May 2027",
+          "bullets": [
+            "UCS1 for Spring 2027, under Professors John DeNero and Ramesh Sridharan."
+          ],
+          "logo": "assets/logos/data8.png"
+        },
+        {
           "company": "Computer Science Mentors",
           "role": "Junior Mentor, CS 88 / DATA C88C",
           "dates": "Sep 2026 - Present",
@@ -206,7 +215,7 @@ const siteData = {
         {
           "company": "CDSS 198 Transfer Seminar",
           "role": "Course Staff (Tutor)",
-          "dates": "Aug 2026 - Present",
+          "dates": "Aug 2026 - Dec 2026",
           "bullets": [
             "Support transfer students' academic transition through study groups, office hours and tutoring.",
             "Lead exam reviews for CS and DS classes."
@@ -230,7 +239,7 @@ const siteData = {
           "bullets": [
             "Taught 4 weekly exam-prep sections, held office hours, helped write midterm and final questions, and led final review sessions."
           ],
-          "logo": "assets/logos/eecs.png"
+          "logo": "assets/logos/cs61a.png"
         },
         {
           "company": "Mentors at De Anza",
@@ -246,6 +255,14 @@ const siteData = {
     {
       "group": "Leadership",
       "items": [
+        {
+          "company": "Open Projects",
+          "role": "Director of SWE, Education Department",
+          "dates": "Jan 2027 - May 2027",
+          "bullets": [
+            "Accepted a director position on Open Projects' Spring 2027 board, in the Education Department."
+          ]
+        },
         {
           "company": "CDSS Dean's Cabinet",
           "role": "Transfer Representative",
@@ -290,7 +307,7 @@ const siteData = {
   "projects": [
     {
       "title": "Next Step",
-      "line": "Next Step is a free website that helps California wildfire survivors deal with the aftermath of a disaster. It is built with plain JavaScript on Cloudflare Pages, with a hosted Llama model on Cloudflare Workers AI that answers from cited source notes. I built it with two other Fung Fellowship students, and I handle the technical side.",
+      "line": "Next Step is a free website that helps California wildfire survivors handle every exchange with their insurer: a finished letter that asks for one clear thing, plain-words explanations of the insurer's replies, and preparation for calls and the adjuster's visit. It is built with plain JavaScript on Cloudflare Pages, with a hosted Llama model on Cloudflare Workers AI that answers from cited source notes. I built it with two other Fung Fellowship students, and I handle the technical side. It was our final presentation project.",
       "when": "",
       "site": "https://next-step-2fg.pages.dev",
       "repo": "https://github.com/nextstep-wildfire/next-step",
@@ -299,7 +316,7 @@ const siteData = {
         "src": "assets/projects/next-step/demo.mp4",
         "poster": "assets/projects/next-step/poster.webp",
         "fallback": "assets/projects/next-step/desk-letter.webp",
-        "alt": "Next Step on a desktop browser, from the home page to a finished letter to an insurer"
+        "alt": "Next Step's demo film: the landing page, then the Desk explaining an insurer message and writing a letter"
       }
     },
     {
@@ -317,7 +334,7 @@ const siteData = {
     },
     {
       "title": "SightLine",
-      "line": "SightLine turns a day of smart-glasses footage into a 60-second recap. It is a project in the Open Projects club, and I'm on its ML team. I built the CLIP clip embeddings and a scoring pipeline that ranks the best moments, both merged.",
+      "line": "SightLine turns a day of smart-glasses footage into a 60-second recap. It is a project in the Open Projects club, and I'm on its ML team. I built the CLIP clip embeddings and a scoring pipeline that ranks the best moments, both merged. I also received the team's glue award, for showing up to every meeting and keeping the team connected.",
       "when": "",
       "repo": "https://github.com/vdkarthikeya/sightline-ml-public",
       "media": {
