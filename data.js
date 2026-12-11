@@ -260,7 +260,7 @@ const siteData = {
           "role": "Director of SWE, Education Department",
           "dates": "Jan 2027 - May 2027",
           "bullets": [
-            "Accepted a director position on Open Projects' Spring 2027 board, in the Education Department."
+            "Incoming Spring 2027 executive board."
           ],
           "logo": "assets/logos/openprojects.png"
         },
