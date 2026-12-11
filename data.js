@@ -132,6 +132,41 @@ const siteData = {
             "muted": true
           }
         ]
+      },
+      {
+        "term": "Spring 2027",
+        "rows": [
+          {
+            "code": "CDSS 94",
+            "title": "Full-Stack Post-Training & RSI",
+            "grade": "IP",
+            "muted": true
+          },
+          {
+            "code": "CS 161",
+            "title": "Computer Security",
+            "grade": "IP",
+            "muted": true
+          },
+          {
+            "code": "IEOR 160",
+            "title": "Nonlinear and Discrete Optimization",
+            "grade": "IP",
+            "muted": true
+          },
+          {
+            "code": "INTEGBI 35AC",
+            "title": "Human Biological Variation",
+            "grade": "IP",
+            "muted": true
+          },
+          {
+            "code": "EECS 127",
+            "title": "Optimization Models in Engineering",
+            "grade": "IP",
+            "muted": true
+          }
+        ]
       }
     ]
   },
