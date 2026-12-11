@@ -145,11 +145,11 @@ const siteData = {
           "role": "Fung Fellow, Health + Innovation Track",
           "dates": "Aug 2026 - Dec 2026",
           "bullets": [
+            "Earned one of three honorable mentions from the judges at our final presentation, an 8-minute pitch with a live demo, with praise for the slide and website design. I designed both the Next Step website and the slides.",
             "Worked on a three-student team in the Fung Fellowship's Health + Innovation track, partnered with The After Collective, a nonprofit helping wildfire survivors. They guided us and we did the work.",
             "Led and ran interviews and prototype sessions with wildfire survivors, recovery group leaders and insurance professionals, and helped narrow the team's focus to the person who runs a household's insurance claim.",
             "Built <a class='ul' href='#projects' data-go='projects'>Next Step</a>, a prototype that helps survivors with insurance: the website, backend, hosting and GitHub repo, with feedback from our sessions built in.",
-            "Served as a DRI, kept the project moving, and kept the documentation current for our instructors, TAs and The After Collective.",
-            "Designed the Next Step website and our final presentation slides. We pitched in an 8-minute presentation with a live demo, and the judges gave our team one of three honorable mentions, praising the slide and website design."
+            "Served as a DRI, kept the project moving, and kept the documentation current for our instructors, TAs and The After Collective."
           ],
           "logo": "assets/logos/fung.png"
         },
