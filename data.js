@@ -293,7 +293,7 @@ const siteData = {
         {
           "company": "Open Projects",
           "role": "Director of SWE, Education Department",
-          "dates": "Jan 2027 - May 2027",
+          "dates": "Incoming Spring 2027",
           "bullets": [
             "Incoming Spring 2027 executive board."
           ],
