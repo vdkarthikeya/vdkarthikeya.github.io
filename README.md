@@ -4,6 +4,12 @@ Source for my portfolio, live at [vdkarthikeya.github.io](https://vdkarthikeya.g
 
 The hero is a real neural network learning in your browser: a small MLP trains live on two interleaved spirals and draws its own decision boundary behind my name.
 
+<p align="center"><img src="docs/img/hero-dark.png" alt="The portfolio hero in dark mode: my name and intro on the left, a neural network's decision boundary drawn live on the right" width="900"></p>
+
+<p align="center"><img src="docs/img/hero-light.png" alt="The same hero in light mode" width="900"></p>
+
+Both shots are the hero after the network has finished training, so the boundary is a clean fit. On the live site it keeps learning while you watch. Click the field to add a point.
+
 ## How the page is built
 
 ```mermaid
