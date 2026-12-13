@@ -232,7 +232,7 @@ const siteData = {
         {
           "company": "DATA C8: Foundations of Data Science",
           "role": "Course Staff (UCS1)",
-          "dates": "Incoming Spring 2027",
+          "dates": "Spring 2027",
           "bullets": [
             "UCS1 for Spring 2027, under Professors John DeNero and Ramesh Sridharan."
           ],
@@ -293,9 +293,9 @@ const siteData = {
         {
           "company": "Open Projects",
           "role": "Director of SWE, Education Department",
-          "dates": "Incoming Spring 2027",
+          "dates": "Spring 2027",
           "bullets": [
-            "Incoming Spring 2027 executive board."
+            "Spring 2027 executive board."
           ],
           "logo": "assets/logos/openprojects.png"
         },
@@ -370,8 +370,9 @@ const siteData = {
     },
     {
       "title": "SightLine",
-      "line": "SightLine turns a day of smart-glasses footage into a 60-second recap. It is a project in the Open Projects club, and I'm on its ML team. I built the CLIP clip embeddings and a scoring pipeline that ranks the best moments, both merged. I also received the team's glue award at the end-of-semester banquet, for showing up to every meeting and keeping the team connected.",
+      "line": "SightLine turns a day of smart-glasses footage into a 60-second recap. It is a project in the Open Projects club, and I'm on its ML team. I built the CLIP clip embeddings and a scoring pipeline that ranks the best moments, both merged.",
       "when": "",
+      "note": "Glue Award: showed up to every meeting and kept the team connected.",
       "repo": "https://github.com/vdkarthikeya/sightline-ml-public",
       "media": {
         "type": "schematic",
