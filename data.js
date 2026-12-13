@@ -268,7 +268,7 @@ const siteData = {
           "logo": "assets/logos/cdss.png"
         },
         {
-          "company": "CS 61A",
+          "company": "CS 61A: The Structure and Interpretation of Computer Programs",
           "role": "Course Staff (UCS1)",
           "dates": "Jun 2026 - Aug 2026",
           "bullets": [
