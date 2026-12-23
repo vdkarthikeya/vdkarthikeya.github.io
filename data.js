@@ -292,7 +292,7 @@ const siteData = {
       "items": [
         {
           "company": "Open Projects",
-          "role": "Director of SWE, Education Department",
+          "role": "Director of DeCal Development, Education Department",
           "dates": "Spring 2027",
           "bullets": [
             "Spring 2027 executive board."
